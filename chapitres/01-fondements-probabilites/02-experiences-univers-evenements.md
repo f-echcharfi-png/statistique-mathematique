@@ -162,7 +162,7 @@ L’expérience physique est la même, mais l’information enregistrée est dif
 
 Le choix de l’univers n’est donc pas une opération purement mécanique. Il constitue une décision de modélisation. Un univers trop détaillé peut alourdir inutilement l’analyse, tandis qu’un univers trop sommaire peut éliminer une information nécessaire à la résolution du problème.
 
-Cette observation conduit également à une première mise en garde : le simple fait d’énumérer les issues d’un univers ne permet pas d’affirmer qu’elles ont toutes la même probabilité. Dans l’univers $\Omega' = \left\{ 0,1,2 \right\}$, les trois nombres de piles possibles ne sont pas nécessairement équiprobables. L’équiprobabilité est une hypothèse particulière qui devra être justifiée.
+Cette observation conduit également à une première mise en garde : le simple fait d’énumérer les issues d’un univers ne permet pas d’affirmer qu’elles ont toutes la même probabilité. Dans l’univers $\Omega' = \lbrace 0,1,2 \rbrace$, les trois nombres de piles possibles ne sont pas nécessairement équiprobables. L’équiprobabilité est une hypothèse particulière qui devra être justifiée.
 
 **Tableau 1.1 — Expériences aléatoires, issues et univers associés**
 
