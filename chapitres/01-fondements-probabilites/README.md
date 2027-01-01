@@ -1,9 +1,14 @@
 # Chapitre 1 — Fondements du calcul des probabilités
 
-Ce dossier est destiné aux ressources complémentaires du chapitre 1 de l’ouvrage *Statistique mathématique*.
+Ce chapitre présente les fondements mathématiques du calcul
+des probabilités et les outils nécessaires à la modélisation
+des phénomènes aléatoires.
 
-## Ressources
+## Sommaire du chapitre
 
-Les exercices, applications et scripts R seront ajoutés après validation.
+- [Objectifs du chapitre](00-objectifs.md)
 
-[Retour au sommaire](../../README.md)
+---
+
+[Retour au sommaire général](../../README.md)
+
