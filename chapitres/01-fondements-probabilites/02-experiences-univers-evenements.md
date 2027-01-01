@@ -85,7 +85,7 @@ $$
 Dans le cas du lancer d’un dé à six faces, l’univers est :
 
 $$
-\Omega = \left\{ 1,2,3,4,5,6 \right\}
+\Omega = \lbrace 1,2,3,4,5,6 \rbrace
 $$
 
 Si l’issue observée est 4, on écrit :
