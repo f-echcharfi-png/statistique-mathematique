@@ -155,7 +155,7 @@ Les issues $(P,F)$ et $(F,P)$ sont différentes, car elles ne décrivent pas la 
 Supposons maintenant que l’on s’intéresse uniquement au **nombre de fois où pile apparaît** au cours des deux lancers. Les résultats possibles sont alors $0$, $1$ et $2$, et l’on peut retenir l’univers :
 
 $$
-\Omega' = \left\{ 0,1,2 \right\}
+\Omega' = \lbrace 0,1,2 \rbrace
 $$
 
 L’expérience physique est la même, mais l’information enregistrée est différente. Dans le premier modèle, une issue décrit la succession complète des deux lancers. Dans le second, elle indique seulement le nombre de piles obtenus.
