@@ -147,7 +147,7 @@ issue %in% A      # TRUE ou FALSE
 Un même phénomène peut être représenté par plusieurs univers. Le choix de l’univers dépend de ce que l’on décide d’observer et de la question à laquelle on souhaite répondre. Considérons deux lancers successifs d’une pièce. Si l’on enregistre le résultat de chaque lancer en tenant compte de leur ordre, l’univers est :
 
 $$
-\Omega = \left\{ (P,P),(P,F),(F,P),(F,F) \right\}
+\Omega = \lbrace (P,P),(P,F),(F,P),(F,F) \rbrace
 $$
 
 Les issues $(P,F)$ et $(F,P)$ sont différentes, car elles ne décrivent pas la même succession de résultats.
