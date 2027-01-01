@@ -6,8 +6,9 @@ des phénomènes aléatoires.
 
 ## Sommaire du chapitre
 
-- [Objectifs du chapitre](00-objectifs.md)
 
+- [Objectifs du chapitre](00-objectifs.md)
+- [Introduction générale](01-introduction.md)
 ---
 
 [Retour au sommaire général](../../README.md)
