@@ -7,8 +7,10 @@ des phénomènes aléatoires.
 ## Sommaire du chapitre
 
 
+
 - [Objectifs du chapitre](00-objectifs.md)
 - [Introduction générale](01-introduction.md)
+- [1. Expériences aléatoires, univers et événements](02-experiences-univers-evenements.md)
 ---
 
 [Retour au sommaire général](../../README.md)
