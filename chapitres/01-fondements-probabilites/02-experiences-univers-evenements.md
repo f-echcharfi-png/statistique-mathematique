@@ -185,7 +185,7 @@ La nature de l’univers dépend du nombre et du type des issues possibles. On d
 **Un univers fini**. Un univers est **fini** lorsqu’il contient un nombre limité d’issues. Il peut alors s’écrire sous la forme :
 
 $$
-\Omega = \left\{ \omega_{1},\omega_{2},\ldots,\omega_{n} \right\}
+\Omega = \lbrace \omega_{1},\omega_{2},\ldots,\omega_{n} \rbrace
 $$
 
 Le lancer d’un dé, le tirage d’une carte ou les deux lancers successifs d’une pièce conduisent à des univers finis.
