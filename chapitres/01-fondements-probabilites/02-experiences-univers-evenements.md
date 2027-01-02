@@ -213,10 +213,10 @@ Cette distinction entre univers fini, dénombrable et continu jouera un rôle im
 Il convient enfin de distinguer rigoureusement une issue de l’événement qui affirme que cette issue s’est produite. Une issue $\omega$ est un **élément** de l’univers, tandis qu’un événement est un **ensemble d’issues**. Dans le lancer d’un dé, 4 est une issue, $4 \in \Omega$. L’événement « obtenir $4$ » est, quant à lui, représenté par l’ensemble ne contenant que cette issue :
 
 $$
-\left\{ 4 \right\} \subseteq \Omega
+\lbrace 4 \rbrace \subseteq \Omega
 $$
 
-Un événement constitué d’une seule issue est appelé **événement élémentaire**. Ainsi, il faut distinguer $\omega = 4$ de $\left\{ \omega \right\} = \left\{ 4 \right\}$. Cette distinction peut sembler formelle dans les exemples les plus simples, mais elle devient indispensable dès qu’un événement rassemble plusieurs issues. La notion générale d’événement et les opérations permettant de combiner les événements sont étudiées dans la sous-section suivante.
+Un événement constitué d’une seule issue est appelé **événement élémentaire**. Ainsi, il faut distinguer $\omega = 4$ de $\lbrace \omega \rbrace = \lbrace 4 \rbrace$. Cette distinction peut sembler formelle dans les exemples les plus simples, mais elle devient indispensable dès qu’un événement rassemble plusieurs issues. La notion générale d’événement et les opérations permettant de combiner les événements sont étudiées dans la sous-section suivante.
 
 ---
 
