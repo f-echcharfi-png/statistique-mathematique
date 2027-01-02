@@ -108,39 +108,12 @@ La figure 1.1 illustre cette construction dans le cas du lancer d’un dé. L’
 
 **Figure 1.1 — De l’expérience aléatoire à l’événement**
 
-![Figure 1.1 — Le lancer d’un dé, l’univers Ω, l’événement A et l’issue observée.](figures/figure-1-1.png)
+![Figure 1.1](figures/figure-1-1.png)
 
-[Ouvrir la version interactive (fichier HTML)](figures/figure-1-1.html) · [Script R complet](figures/figure-1-1.R)
+[Ouvrir la version interactive](figures/figure-1-1.html)
 
-Si vous consultez ce document dans le dépôt GitHub sans GitHub Pages, téléchargez le fichier HTML et ouvrez-le dans votre navigateur. Il fonctionne sans connexion et sans installation de R.
+[Consulter le code R](figures/figure-1-1.R)
 
-<details>
-<summary>Afficher le code R — construction du modèle probabiliste</summary>
-
-```r
-# Définir l'univers et les événements
-omega <- 1:6
-evenements <- list(
-  pair = omega[omega %% 2 == 0],
-  impair = omega[omega %% 2 != 0],
-  sup4 = omega[omega > 4],
-  six = omega[omega == 6],
-  all = omega,
-  none = integer(0)
-)
-
-# Exemple initial (comme dans la figure du manuel)
-issue <- 4L
-A <- evenements$pair
-issue %in% omega  # TRUE
-issue %in% A      # TRUE
-
-# Simuler un lancer d'un dé équilibré
-issue <- sample(omega, size = 1L)
-issue %in% A      # TRUE ou FALSE
-```
-
-</details>
 
 #### L’univers dépend de l’observation retenue
 
