@@ -193,7 +193,7 @@ Le lancer d’un dé, le tirage d’une carte ou les deux lancers successifs d�
 **Un univers infini dénombrable**. Un univers est **infini dénombrable** lorsque ses issues peuvent être rangées dans une suite. Si l’on observe le nombre de clients entrant dans un magasin au cours d’une heure, l’univers peut être représenté par :
 
 $$
-\Omega = \left\{ 0,1,2,3,\ldots \right\}
+\Omega = \lbrace 0,1,2,3,\ldots \rbrace
 $$
 
 Le nombre d’issues est infini, mais chacune d’elles correspond à un entier pouvant être identifié séparément.
